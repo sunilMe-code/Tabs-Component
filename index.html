@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabs Component</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav>
+        <div class="logo">
+            <h2>Music</h2>
+            <img src="images/Music.gif" alt="">
+            <h2>World</h2>
+        </div>
+        <div class="tabs">
+            <button class="tab-btn active" data-tab="tab1">Home</button>
+            <button class="tab-btn" data-tab="tab2">About</button>
+            <button class="tab-btn" data-tab="tab3">Content</button>
+        </div>
+        <div class="icon">
+            <img src="images/Globe.svg" alt="">
+        </div>
+    </nav>
+    <div class="tabs-container">
+        <div class="tabs-content">
+            <div class="tab-content active" id="tab1">
+                <img class="aImage" src="images/Aimage.png" alt="">
+                <h2>MUSIC</h2>
+                <h2>WORLD</h2>
+                <div class="music-album-cards">
+                    <div class="card">
+                        <div class="title">
+                            <h2>CHILL</h2>
+                        </div>
+                        <img src="images/Chill.png" alt="">
+                    </div>
+                    <div class="card">
+                        <div class="title">
+                            <h2>POP</h2>
+                        </div>
+                        <img src="images/Pop.png" alt="">
+                    </div>
+                    <div class="card">
+                        <div class="title">
+                            <h2>LOVE</h2>
+                        </div>
+                        <img src="images/Love.png" alt="">
+                    </div>
+                </div>
+            </div>
+            <div class="tab-content" id="tab2">
+                <img class="bImage" src="images/Bimage.png" alt="">
+                <div class="title">
+                    <h1>Trending Music</h1>
+                </div>
+                <div class="paragraph">
+                    <p>Explore top-chart songs, newly released albums, and curated playlists.
+                        Updated daily with fresh tracks from pop, hip-hop, electronic, and more.</p>
+                </div>
+            </div>
+            <div class="tab-content" id="tab3">
+                <img class="bImage" src="images/Aimage.png" alt="">
+                <div class="title">
+                    <h1>About Musicworld</h1>
+                </div>
+                <div class="paragraph">
+                    <p>Musicworld is a modern music streaming platform designed to deliver high-quality audio and a
+                        seamless user experience. Our mission is to connect listeners with the music they love through a
+                        clean and interactive interface.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
